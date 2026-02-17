@@ -1,0 +1,82 @@
+---
+title: "Appendix – LLM Draft/Outline and Commentary"
+format:
+  html:
+    theme: cosmo
+    toc: false
+---
+
+## Student Information
+- **Name:** Jsatin Kumar  
+- **Program:** MBA – Business Analytics  
+- **University:** University Canada West  
+- **Assignment:** One-Page MBA Portfolio Webpage with Quarto & LLM  
+
+---
+
+## 1) Planning and Research (Brief)
+I reviewed examples of MBA student portfolio webpages and identified common sections used for a professional “digital business card.” I then selected my key highlights to include: education, one relevant role (Data Analyst), academic projects, skills, and a clear career objective.
+
+---
+
+## 2) LLM-Assisted Drafting
+
+### Prompt Used
+> Create an outline and sample text for a one-page MBA student portfolio webpage including an About section, Education, Professional Experience, Projects, Skills, Career Objective, and Contact information.
+
+### LLM-Generated Draft Outline (Initial)
+- Header with name + professional tagline  
+- About / brief bio  
+- Contact (email, LinkedIn, location)  
+- Education (MBA + bachelor’s)  
+- Professional experience highlights  
+- Academic & project work  
+- Skills (technical, business, soft skills)  
+- Career objective  
+
+### LLM-Generated Sample Text (Draft Version)
+**About (draft):**  
+“I am an MBA candidate specializing in business analytics. I turn data into actionable insights through analysis and visualization.”
+
+**Education (draft):**  
+“MBA in Business Analytics; Bachelor’s in Computer Applications.”
+
+**Experience (draft):**  
+“Supported data preparation, reporting, and visualization to help decision-making.”
+
+**Projects (draft):**  
+“Sales analysis, Python assignments, marketing strategy project, competitive analysis.”
+
+**Skills (draft):**  
+“Python, Excel, Tableau; business analysis; communication and teamwork.”
+
+**Career Objective (draft):**  
+“Seeking an opportunity as a business analyst to apply analytics and visualization.”
+
+---
+
+## 3) Personalization and Editing (What I changed and why)
+
+### What I kept (with revisions)
+- The overall **one-page structure** (About → Education → Experience → Projects → Skills → Career Objective → Contact)
+- The professional tone (short, clear, recruiter-friendly)
+
+### What I revised (and why)
+- **Rewrote sentences in my own voice** to improve authenticity and match MBA-level wording  
+- **Corrected and verified details** to reflect my real background:
+  - University Canada West (MBA Business Analytics, expected June 2026)
+  - Punjabi University (BCA, 2020)
+  - Data Analyst — APPSYSCO (2021–2022)
+  - Projects: Sales analysis, Python foundations, UnVrap marketing project, BYD vs Tesla analysis
+- **Improved formatting** using Markdown headings and bullet points for clarity and readability
+- **Adjusted design** using CSS to create a professional left/right layout and keep the page concise
+
+---
+
+## 4) Reflection on LLM Use
+Using an LLM helped me draft a clear structure quickly and improve wording ideas. However, I ensured the final content is accurate, personalized, and written in my own voice. The LLM supported brainstorming and early drafting, but the final webpage reflects my actual education, experience, and goals.
+
+---
+
+## 5) Portfolio Link
+ https://dhimanjatin191.github.io/mba-portfolio/ 
